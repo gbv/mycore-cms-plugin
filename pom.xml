@@ -10,7 +10,7 @@
   <artifactId>cms-module</artifactId>
   <version>2025.12-SNAPSHOT</version>
   <properties>
-    <mycore.version>2025.12.2-SNAPSHOT</mycore.version>
+    <mycore.version>2025.12.3-SNAPSHOT</mycore.version>
   </properties>
   <build>
     <plugins>
